@@ -41,3 +41,4 @@ th{font-size:.8rem;text-transform:uppercase;letter-spacing:.5px;color:var(--mute
 footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);font-size:.9rem}
 @media(max-width:600px){main article{padding:20px 18px}.hero h1{font-size:1.7rem}nav a{margin-left:12px}table,th,td{font-size:.93rem}}
 @media print{header.site,footer,.back,.video,.btn{display:none}body{background:#fff}main article{border:0;padding:0}}
+article h3{margin:22px 0 6px;font-size:1.1rem;color:var(--accent-dark)}
