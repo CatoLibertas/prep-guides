@@ -56,3 +56,6 @@ article h3{margin:22px 0 6px;font-size:1.1rem;color:var(--accent-dark)}
 .card-sheet ol li{margin-bottom:10px}
 .warn{background:#fdecea;border:2px solid #c0392b;border-radius:8px;padding:12px 16px;font-weight:600;margin-top:14px}
 @media print{.card-sheet{border-width:2px}}
+.photo{margin:18px 0;text-align:center}
+.photo img{max-width:100%;max-height:460px;border-radius:10px;border:1px solid var(--line)}
+.photo figcaption{font-size:.9rem;color:var(--muted);margin-top:6px}
