@@ -42,3 +42,11 @@ footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--muted);f
 @media(max-width:600px){main article{padding:20px 18px}.hero h1{font-size:1.7rem}nav a{margin-left:12px}table,th,td{font-size:.93rem}}
 @media print{header.site,footer,.back,.video,.btn{display:none}body{background:#fff}main article{border:0;padding:0}}
 article h3{margin:22px 0 6px;font-size:1.1rem;color:var(--accent-dark)}
+.checklist th,.checklist td{border:1px solid var(--line);padding:14px 8px}
+.checklist td{height:46px}
+.checklist .c1{width:40%}
+.checklist .c2{width:22%}
+.checklist .c3{width:16%}
+.checklist .c4{width:22%}
+.prompts li{margin-bottom:8px}
+@media print{.noprint{display:none}.checklist td{height:40px}}
