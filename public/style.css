@@ -61,3 +61,10 @@ article h3{margin:22px 0 6px;font-size:1.1rem;color:var(--accent-dark)}
 .photo figcaption{font-size:.9rem;color:var(--muted);margin-top:6px}
 
 .sig{font-style:italic;margin-top:8px}
+
+.hero-band{background:#1c5449;color:#fff;padding:40px 0 0;text-align:left}
+.hero-band h1{font-size:2.1rem;line-height:1.2;margin:0 0 10px;color:#fff}
+.hero-band p{color:#d8e8e1;font-size:1.1rem;margin:0;max-width:640px}
+.hero-band img{display:block;width:100%;max-width:760px;height:auto;margin:14px auto 0}
+@media(max-width:600px){.hero-band{padding-top:28px}.hero-band h1{font-size:1.7rem}}
+.home header.site{background:#1c5449}
