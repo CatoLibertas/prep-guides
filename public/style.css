@@ -68,3 +68,23 @@ article h3{margin:22px 0 6px;font-size:1.1rem;color:var(--accent-dark)}
 .hero-band img{display:block;width:100%;max-width:760px;height:auto;margin:14px auto 0}
 @media(max-width:600px){.hero-band{padding-top:28px}.hero-band h1{font-size:1.7rem}}
 .home header.site{background:#1c5449}
+
+/* Print: clean pages for paper or Save as PDF */
+@page{margin:.7in}
+@media print{
+  html{scroll-behavior:auto}
+  body{font-size:11.5pt;line-height:1.5;color:#000;background:#fff;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .hero-band,.toc,.grid{display:none}
+  main.wrap{max-width:none;padding:0}
+  main article{margin:0;border:0;border-radius:0;padding:0}
+  article h1{font-size:20pt}
+  article h2{font-size:14pt;break-after:avoid;page-break-after:avoid}
+  article h3{break-after:avoid;page-break-after:avoid}
+  p,li{orphans:3;widows:3}
+  .note,.warn,figure,.photo,table tr,.card-sheet{break-inside:avoid;page-break-inside:avoid}
+  img{max-width:100%;height:auto}
+  a{color:#000;text-decoration:underline}
+  a[href^="http"]:not(.btn)::after{content:" (" attr(href) ")";font-size:9pt;word-break:break-all;color:#333}
+  article::after{content:"Printed from Prep Guides. Guides are updated over time, so check the website for the latest version.";display:block;margin-top:24px;padding-top:8px;border-top:1px solid #999;font-size:9pt;color:#333}
+  .card-sheet::after,.card-sheet~*::after{content:none}
+}
