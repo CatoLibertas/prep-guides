@@ -44,7 +44,7 @@ block=f"""<!-- WHATS-NEW-START -->
     <h2>What&rsquo;s new</h2>
     <ul>
 {lis}    </ul>
-    <p class="rss"><a href="feed.xml">Follow with RSS</a></p>
+    <p class="rss"><a href="feed.xml">Follow with RSS</a> (Really Simple Syndication, a feed for news readers)</p>
   </section>
   <!-- WHATS-NEW-END -->"""
 if '<!-- WHATS-NEW-START -->' in h:
