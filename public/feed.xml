@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+ <channel>
+  <title>Prep Guides</title>
+  <link>https://prep-guides.smallblockfuelie.workers.dev/</link>
+  <description>Free, plain-English guides for emergency water, food, and home preparedness.</description>
+  <language>en-us</language>
+  <atom:link href="https://prep-guides.smallblockfuelie.workers.dev/feed.xml" rel="self" type="application/rss+xml"/>
+  <lastBuildDate>Wed, 02 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+   <title>A Free Library of How-To Manuals</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/field-manual-vault.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/field-manual-vault.html</guid>
+   <pubDate>Wed, 02 Dec 2026 12:00:00 +0000</pubDate>
+   <description>Thousands of free manuals on first aid, navigation, water, radio, and more, and how to keep a searchable copy that works with no internet.</description>
+  </item>
+  <item>
+   <title>Beyond Food and Water</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/beyond-food-and-water.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/beyond-food-and-water.html</guid>
+   <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+   <description>The things people forget to stock: medications, batteries, cash, and items unique to your household. Includes a printable checklist.</description>
+  </item>
+  <item>
+   <title>Storing Dry Goods</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/dry-goods.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/dry-goods.html</guid>
+   <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+   <description>Rice, beans, oats, and other dry goods: how to buy in bulk, package with buckets, Mylar bags, and oxygen absorbers, and store for the long term.</description>
+  </item>
+  <item>
+   <title>Build a Food Supply Without Breaking the Bank</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/food-rotation.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/food-rotation.html</guid>
+   <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+   <description>A simple buy-two method for stocking and rotating canned goods and other long-lasting foods a little at a time.</description>
+  </item>
+  <item>
+   <title>How to Use Your Bucket Water Filter</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/water-filter-use.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/water-filter-use.html</guid>
+   <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+   <description>Settle, decant, filter, and disinfect. Includes a printable one-page card to laminate.</description>
+  </item>
+  <item>
+   <title>Build a Bucket Water Filter</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/water-filter.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/water-filter.html</guid>
+   <pubDate>Tue, 01 Dec 2026 12:00:00 +0000</pubDate>
+   <description>A gravity-fed filter made from five-gallon buckets, activated carbon, sand, and ceramic filters. Parts list and video included.</description>
+  </item>
+ </channel>
+</rss>

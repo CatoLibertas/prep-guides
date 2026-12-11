@@ -88,3 +88,13 @@ article h3{margin:22px 0 6px;font-size:1.1rem;color:var(--accent-dark)}
   article::after{content:"Printed from Prep Guides. Guides are updated over time, so check the website for the latest version.";display:block;margin-top:24px;padding-top:8px;border-top:1px solid #999;font-size:9pt;color:#333}
   .card-sheet::after,.card-sheet~*::after{content:none}
 }
+
+/* What's new + New badge */
+.whatsnew{margin:0 0 1.5rem;padding:1rem 1.25rem;border:1px solid #d6dde3;border-radius:8px;background:#f7f9fb}
+.whatsnew h2{margin:0 0 .5rem;font-size:1.15rem}
+.whatsnew ul{list-style:none;margin:0;padding:0}
+.whatsnew li{margin:.25rem 0}
+.whatsnew .when{color:#555;font-size:.9rem;margin-right:.4rem}
+.whatsnew .rss{margin:.6rem 0 0;font-size:.9rem}
+.new{display:inline-block;margin-left:.4rem;padding:.05rem .45rem;border-radius:999px;background:#c0392b;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.03em;vertical-align:middle}
+@media print{.whatsnew,.new{display:none}}
