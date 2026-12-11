@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Off-Grid and Secure Messaging | Prep Guides</title>
+<meta name="description" content="An introduction to off-grid and secure text messaging with low-cost long range (LoRa) radios, using Meshtastic and MeshCore: solar repeaters, private group channels, ready-made and build-it-yourself options, and entry-level prices.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site"><div class="wrap">
+  <a class="brand" href="index.html">Prep Guides</a>
+  <nav><a href="index.html">All Guides</a></nav>
+</div></header>
+<main class="wrap">
+<article>
+  <span class="tag">Communication</span>
+  <h1>Off-Grid and Secure Messaging</h1>
+  <p class="lede">If cell service and the internet go down, how do you send a text message to family or neighbors? Small, low-cost radios can do it. They use a technology called <strong>LoRa</strong>, short for &ldquo;long range,&rdquo; which sends short messages over long distances using very little power. Many radios that use it link up into a &ldquo;mesh,&rdquo; where each one can pass messages along to the next. This guide introduces two popular, free, open-source systems built on it: <strong><a href="https://meshtastic.org/">Meshtastic</a></strong> and <strong><a href="https://meshcore.io/">MeshCore</a></strong>.</p>
+
+  <div class="note"><strong>This is a basic introduction.</strong> It is a short overview of Meshtastic, MeshCore, and what they cost. It does not cover everything. It is meant to introduce the idea and give you something to think about.</div>
+
+  <div class="note"><strong>Interested in more?</strong> This is an introduction. If you would like to learn more and you know how to reach me, let me know. I may be able to give more specific details on a single system, either Meshtastic or MeshCore. - Heath</div>
+
+  <div class="toc"><strong>On this page</strong><ol>
+    <li><a href="#what">What these are</a> (what is Meshtastic, what is MeshCore)</li>
+    <li><a href="#grid">When the grid is down</a></li>
+    <li><a href="#group">Better with a community</a></li>
+    <li><a href="#solar">Solar-powered repeaters</a></li>
+    <li><a href="#channels">Group and private messages</a></li>
+    <li><a href="#ready">Buy ready-made</a></li>
+    <li><a href="#oldphone">Use an old phone you already have</a></li>
+    <li><a href="#devices">What can connect to the radio</a></li>
+    <li><a href="#atak">Works with ATAK</a></li>
+    <li><a href="#nearby">See what is already near you</a></li>
+    <li><a href="#learn">Learn more on YouTube</a></li>
+    <li><a href="#together">Build your own</a></li>
+    <li><a href="#cost">What it costs to start</a></li>
+    <li><a href="#limits">Limits to know about</a></li>
+    <li><a href="#sources">Sources</a></li>
+  </ol></div>
+
+  <h2 id="what">What these are</h2>
+  <p>Both systems use inexpensive LoRa radios, and both work with a phone app. You type a message on your phone, and a small radio does the sending. Some terms you will see:</p>
+  <ul>
+    <li><strong>Node:</strong> any radio that is part of the network.</li>
+    <li><strong>Companion:</strong> a small radio that pairs with your phone, usually over Bluetooth. It is the one you carry.</li>
+    <li><strong>Repeater:</strong> a radio, often placed high up, that passes messages along to extend the range.</li>
+    <li><strong>Firmware:</strong> the software that runs inside a radio. &ldquo;Flashing&rdquo; a radio means loading firmware onto it.</li>
+    <li><strong>Open source:</strong> the software&rsquo;s design is public, so anyone can use it, check it, and improve it.</li>
+  </ul>
+
+  <h3>What is Meshtastic?</h3>
+  <p><a href="https://meshtastic.org/">Meshtastic</a> describes itself as a community-driven, open-source project that uses inexpensive LoRa radios as a long-range, off-grid communication platform, with no need for cell, Wi-Fi, or other traditional network infrastructure. In Meshtastic, radios rebroadcast messages to form the mesh, so no dedicated router is needed. It also says LoRa is usable in most regions without an extra license, unlike ham radio.</p>
+
+  <h3>What is MeshCore?</h3>
+  <p><a href="https://meshcore.io/">MeshCore</a> describes itself as a decentralized mesh radio platform that sends encrypted messages over long distances using LoRa, with no towers, subscriptions, or servers. In MeshCore, ordinary user radios do not repeat other people&rsquo;s messages. Repeaters do, which MeshCore says keeps the airwaves from flooding.</p>
+
+  <h2 id="grid">When the grid is down</h2>
+  <p>Because these radios talk to each other directly, they do not depend on cell towers or the internet. That is what makes them interesting for emergencies. They do still need power, so plan for batteries, solar, or a way to charge them. Range depends on terrain and buildings. Hills, trees, and houses block the signal.</p>
+
+  <h2 id="group">Better with a community</h2>
+  <p>One radio by itself does nothing. Two radios can talk. A neighborhood of radios, plus a few repeaters placed high up, can cover a town. MeshCore advises mounting repeaters high above ground to extend coverage.</p>
+  <p>That is why a group matters. Neighbors, family, or a church can each put up a node and share the work.</p>
+
+  <h2 id="solar">Solar-powered repeaters</h2>
+  <p>Many community builders make their repeaters solar powered, using inexpensive, widely available parts, so a repeater does not need to be plugged in. In North America, the panel should face south and have a mostly unshaded view of the southern sky. A repeater that is built this way can run on its own for long stretches with no one tending it. You build it, set it up, and let it work.</p>
+  <h2 id="channels">Group and private messages</h2>
+  <p>On the same network, you can have both open conversations and private ones. Private does not just mean two people. A private channel can be for a group of any size, such as your family, your church, or an organization.</p>
+  <ul>
+    <li><strong>Meshtastic:</strong> a group becomes private by agreeing on the same channel name and the same secret key. Radios with a different name or key cannot take part. Meshtastic suggests putting private groups on a secondary channel, and its radios have eight channel slots in all. Its default channel uses a publicly known key, so it is not private. The app can share a private channel with others by QR code or link.</li>
+    <li><strong>MeshCore:</strong> a private channel uses a randomly generated secret key, and messages are secure between the people who know it. The app can share the channel by QR code or link. MeshCore also has &ldquo;hashtag&rdquo; channels, but anyone who knows the hashtag can work out the key, so those are not private.</li>
+    <li><strong>Direct messages</strong> between two people are separate. Meshtastic says only the sender and recipient can read these.</li>
+  </ul>
+  <p>Anyone who has a channel&rsquo;s key can read everything on it, so share the key only with the people you intend. A repeater does not need your key to pass your messages along. Both projects say relay radios can forward messages without being able to read them.</p>
+
+  <h2 id="ready">Buy ready-made</h2>
+  <p>You do not have to build anything. Companies sell finished companions and finished repeaters, including solar repeaters. You can order them, have them delivered to your house, load the firmware if it is not already installed, and start using them right away. For many people this is the easiest way to begin.</p>
+
+  <h2 id="oldphone">Use an old phone you already have</h2>
+  <p>A companion radio usually pairs with a phone over Bluetooth. The phone runs the free Meshtastic or MeshCore app, and the radio does the long-distance work. The phone does not need cell service or a phone plan for this. So a retired phone that still turns on, sitting in a junk drawer, can be put back to work.</p>
+  <p>It does not have to be the phone you carry every day. One idea is to keep an emergency messaging bundle together in one box: the old phone, its charger, and your Meshtastic and MeshCore radios. In an emergency, the box comes out and everything is in one place. Nobody has to buy a new phone or a dedicated device.</p>
+  <ul>
+    <li><strong>Set it up ahead of time.</strong> Downloading the app takes an internet connection, so install the app and pair it with the radio while the internet still works. MeshCore&rsquo;s own guide suggests saving an offline copy of the software.</li>
+    <li><strong>Check that the phone is new enough.</strong> The apps need a fairly recent version of the phone&rsquo;s software. Meshtastic&rsquo;s documentation lists Android 8.0 as the minimum. For other phones, look at the app store page for the app.</li>
+    <li><strong>Keep it charged.</strong> Check the phone now and then, since a battery left in a drawer can run down.</li>
+  </ul>
+
+  <h2 id="devices">What can connect to the radio</h2>
+  <p>You are not limited to one kind of device. Meshtastic has apps for Android and Apple devices, and a web client that runs in a browser. MeshCore says its app is available on Android, iOS, Windows, Mac, Linux, and the web. Phones, tablets, and computers can all work, as long as the device has a supported app or browser and a way to connect.</p>
+  <p>Bluetooth is the usual connection, but a device having Bluetooth is not enough by itself. It also needs a supported app or browser. For example, Meshtastic&rsquo;s web client uses a browser feature for Bluetooth that works mainly in Chromium-based browsers such as Google Chrome or Microsoft Edge. Check each project&rsquo;s page for your device before you count on it.</p>
+
+  <h2 id="atak">Works with ATAK</h2>
+  <p>Another advantage of Meshtastic is that it can work with ATAK, which stands for Android Team Awareness Kit. ATAK is a map app that shows where the members of a team are. Meshtastic has an official plugin that sends ATAK&rsquo;s data over the mesh radio network. The plugin runs on Android, and the Meshtastic app must be running on the same device. ATAK is a topic we hope to cover in the future.</p>
+
+  <h2 id="nearby">See what is already near you</h2>
+  <p>Each project has a public map of repeaters and other nodes that people have chosen to report. You can look at them yourself to see whether anyone has set up equipment near you:</p>
+  <ul>
+    <li><a href="https://meshtastic.liamcottle.net/">Meshtastic map</a> (a community-run map of Meshtastic nodes)</li>
+    <li><a href="https://map.meshcore.io/">MeshCore map</a> (the MeshCore project&rsquo;s own map of repeaters)</li>
+  </ul>
+  <p>A map shows only nodes that are set up to report their location. Private nodes will not appear, so an empty spot on the map does not prove that no one is nearby. If your area is empty, that is also the chance to start one.</p>
+
+  <h2 id="learn">Learn more on YouTube</h2>
+  <p>There is a large amount of free video on both Meshtastic and MeshCore. Search YouTube for either name and you will find people building the devices, flashing them, setting them up, and showing how to use them. Others compare the two systems and explain which one suits different situations. Videos are made by many different people, so check what you learn against each project&rsquo;s own documentation, which is linked in the Sources below.</p>
+
+  <h2 id="together">Build your own</h2>
+  <p>One of the things that draws many people to Meshtastic and MeshCore is that you can buy the individual parts for less money and put them together yourself. You can do it on your own. Some builders even start with an inexpensive solar light from a hardware store and reuse its case, solar panel, battery, and charger.</p>
+  <p>Many people do not own a soldering iron, or do not know how to use one. Soldering joins parts together on a circuit board. If that is you, one option is to build with others. Find a few interested people and someone who has the tools and the skill. They can show everyone how to build their own companion and their own repeater, and at the end of the day each person can take their radio home. You might find that person in your own circle or in a nearby one. It is an option, not a requirement.</p>
+
+  <h2 id="cost">What it costs to start</h2>
+  <p>Prices below are in U.S. dollars and are what we saw on December 10, 2026. They change, and they leave out shipping and sales tax.</p>
+  <div class="note"><strong>The price of the board is not the price of the radio.</strong> A working unit needs more than the radio board. You also need an antenna, a battery, a case, and a USB cable to charge it. A solar repeater also needs a solar panel, a charger, and a weatherproof case. We do not list prices for those extras, because they vary too much: battery size and type, cable length, antenna type, and more. Look at the total, not just the board. If you already have a spare phone or cables, your cost is lower.</div>
+
+  <h3>A companion (the one you carry)</h3>
+  <ul>
+    <li><strong>Ready-made:</strong> the SenseCAP T1000-E is a sealed, credit-card-sized radio with GPS (global positioning system) and a battery. One review site lists it at roughly $45 to $60. It ships with Meshtastic, and MeshCore lists it as supported.</li>
+    <li><strong>Complete kits you assemble:</strong> Heltec V4 kits that include the board, battery, case, and antenna were listed at about $42 to $90, depending on the seller and whether GPS is included.</li>
+    <li><strong>Buying the parts yourself:</strong> a Heltec V4 board alone is listed by the maker at $17.90 to $27.50. You then add the battery and case. The gap between that and the complete kits above, roughly $25 to $60, is about what the battery, case, and antenna cost.</li>
+    <li><strong>Smaller and cheaper:</strong> Seeed Studio&rsquo;s XIAO nRF52840 and Wio-SX1262 kit is much smaller. Seeed lists it at $13.49 before tax, and a U.S. seller listed it at $15.72. The listing includes an antenna. You still add a battery and a case, which you can 3D print.</li>
+  </ul>
+
+  <h3>A repeater (placed outdoors)</h3>
+  <ul>
+    <li><strong>Ready-made solar:</strong> Seeed&rsquo;s SenseCAP Solar Node P1-Pro, which includes GPS and batteries, was $94.78 at one U.S. seller and $119 at another. The base P1 launched at $69.90, but the batteries are extra. RAKwireless sells solar repeaters from about $99 to $299. One marketplace listing for the version sold with MeshCore installed was $209.99, so compare sellers.</li>
+    <li><strong>Build it yourself:</strong> one builder reports that a hardware-store solar light, about $10, provides the case, solar panel, battery, and charging circuit. Add the Seeed radio kit at about $13 to $16, and a basic solar repeater&rsquo;s parts come to roughly $25 to $30. That is our own addition of the two prices, and it will vary.</li>
+  </ul>
+  <p>Start with two radios so you can see them talk to each other. Check each project&rsquo;s site for supported hardware before you buy.</p>
+
+  <h2 id="limits">Limits to know about</h2>
+  <div class="note"><strong>Encrypted does not mean unbreakable.</strong> Meshtastic says its encryption is not as strong as Signal and that it lacks forward secrecy. Message headers are not encrypted, and some information such as position is sent with the channel key. Do not treat these radios as a place for secrets. Check each project&rsquo;s own security notes.</div>
+  <ul>
+    <li><strong>Local rules:</strong> you must set the correct radio frequency for your region when you set up a device.</li>
+    <li><strong>Power:</strong> radios need batteries or charging.</li>
+    <li><strong>Range:</strong> terrain and buildings limit it. Results vary.</li>
+    <li><strong>Network:</strong> the more people in your area who use it, the better it works.</li>
+  </ul>
+
+  <h2 id="sources">Sources</h2>
+  <ul>
+    <li><a href="https://meshtastic.org/docs/introduction/">Meshtastic: Introduction</a></li>
+    <li><a href="https://meshtastic.org/docs/configuration/radio/channels/">Meshtastic: Channels</a></li>
+    <li><a href="https://meshtastic.org/docs/overview/encryption/">Meshtastic: Encryption</a></li>
+    <li><a href="https://meshcore.co.uk/">MeshCore (meshcore.co.uk)</a></li>
+    <li><a href="https://meshtastic.org/docs/software/android/installation">Meshtastic: Android installation</a> (minimum Android version)</li>
+    <li><a href="https://www.elecrow.com/download/product/LMM16509D/MeshCore_APP_Guide.pdf">MeshCore app guide (Elecrow)</a> (app on phone, offline copy)</li>
+    <li><a href="https://meshtastic.org/docs/software/integrations/integrations-atak-plugin/">Meshtastic: ATAK plugin</a></li>
+    <li><a href="https://meshtastic.org/docs/software/web-client/">Meshtastic: Web client</a></li>
+    <li><a href="https://meshcore.io/">MeshCore (meshcore.io)</a> (apps for phones, computers, and the web)</li>
+    <li><a href="https://meshtastic.liamcottle.net/">Meshtastic map</a> (how nodes get on the map)</li>
+    <li><a href="https://blog.meshcore.io/2026/04/04/meshcore-map">MeshCore blog: the MeshCore map</a></li>
+    <li><a href="https://docs.meshcore.io/faq/">MeshCore FAQ</a> (frequently asked questions: repeaters, supported hardware)</li>
+    <li><a href="https://wiki.eastmesh.au/meshcore/channels-and-keys/">EastMesh community wiki: MeshCore channels and keys</a></li>
+    <li><a href="https://mesh.oppedahl.com/?p=163">LoRa Mesh blog: installing a MeshCore solar repeater</a> (panel faces south)</li>
+    <li><a href="https://mesh.oppedahl.com/?p=226">LoRa Mesh blog: building DIY MeshCore repeaters from a solar light</a></li>
+    <li><a href="https://files.seeedstudio.com/Bazaar/product_pdf/102010710.pdf">Seeed Studio: XIAO nRF52840 &amp; Wio-SX1262 kit datasheet</a> (price)</li>
+    <li><a href="https://www.robotshop.com/products/xiao-nrf52840-wio-sx1262-kit-for-meshtastic">RobotShop: XIAO nRF52840 &amp; Wio-SX1262 kit</a> (price, includes antenna)</li>
+    <li><a href="https://www.robotshop.com/products/sensecap-solar-node-p1-pro-for-meshtastic-w-gps-battery">RobotShop: SenseCAP Solar Node P1-Pro</a> (price)</li>
+    <li><a href="https://www.cnx-software.com/2025/04/24/sensecap-solar-node-p1-and-p1-pro-are-low-cost-outdoor-meshtastic-repeaters/">CNX Software: SenseCAP Solar Node P1 and P1-Pro</a> (launch prices, RAKwireless range)</li>
+    <li><a href="https://muzi.works/products/seeed-studio-sensecap-solar-node-p1-pro">Muzi Works: SenseCAP Solar Node P1-Pro</a> (price)</li>
+    <li><a href="https://www.newegg.com/p/3C6-00UV-00466">Newegg listing: MeshCore SenseCAP Solar Node P1-Pro</a> (price)</li>
+    <li><a href="https://www.newegg.com/p/3C6-05G2-01ZD2">Newegg listing: Heltec V4 complete kit</a> (price)</li>
+    <li><a href="https://www.etsy.com/listing/1878440284">Etsy listing: assembled Heltec V4 nodes</a> (prices)</li>
+    <li><a href="https://heltec.org/shop">Heltec shop</a> (board prices)</li>
+    <li><a href="https://ameridroid.com/collections/meshtastic">Ameridroid: Meshtastic collection</a> (retail prices)</li>
+    <li><a href="https://computingforgeeks.com/best-meshtastic-device/">Computing for Geeks: Best Meshtastic devices</a> (T1000-E price range)</li>
+  </ul>
+
+  <a class="back" href="index.html">&larr; Back to all guides</a>
+</article>
+</main>
+<footer><div class="wrap">Free community resource.</div></footer>
+</body>
+</html>

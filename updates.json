@@ -4,6 +4,12 @@
   "site_description": "Free, plain-English guides for emergency water, food, and home preparedness.",
   "updates": [
     {
+      "file": "mesh-messaging.html",
+      "title": "Off-Grid and Secure Messaging",
+      "date": "2026-12-10",
+      "summary": "How small, low-cost LoRa radios running Meshtastic or MeshCore can send text messages when cell service and the internet are down, plus what they cost."
+    },
+    {
       "file": "field-manual-vault.html",
       "title": "A Free Library of How-To Manuals",
       "date": "2026-12-02",
