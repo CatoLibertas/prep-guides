@@ -6,7 +6,21 @@
   <description>Free, plain-English guides for emergency water, food, and home preparedness.</description>
   <language>en-us</language>
   <atom:link href="https://prep-guides.smallblockfuelie.workers.dev/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Thu, 10 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+   <title>A Portable Water Filter for Your Get-Home or Bug-Out Bag</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/portable-water-filter.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/portable-water-filter.html</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <description>A small Sawyer Mini filter for one person: three ways to use it, how to backflush it, and purification tablets to finish the job.</description>
+  </item>
+  <item>
+   <title>Choosing a Portable Water Filter</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/choose-portable-water-filter.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/choose-portable-water-filter.html</guid>
+   <pubDate>Mon, 14 Dec 2026 12:00:00 +0000</pubDate>
+   <description>Other reputable portable filters, the Sawyer Squeeze for two people, and how to make sure a bag fits a filter.</description>
+  </item>
   <item>
    <title>Off-Grid and Secure Messaging</title>
    <link>https://prep-guides.smallblockfuelie.workers.dev/mesh-messaging.html</link>
