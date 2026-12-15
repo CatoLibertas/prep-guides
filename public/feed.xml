@@ -6,7 +6,14 @@
   <description>Free, plain-English guides for emergency water, food, and home preparedness.</description>
   <language>en-us</language>
   <atom:link href="https://prep-guides.smallblockfuelie.workers.dev/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Mon, 14 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+   <title>Skills: Supplies Are Only Half of Being Prepared</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/skills.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/skills.html</guid>
+   <pubDate>Tue, 15 Dec 2026 12:00:00 +0000</pubDate>
+   <description>Why skills matter as much as supplies, how to split them across your household and group, and why to start with skills for short emergencies.</description>
+  </item>
   <item>
    <title>A Portable Water Filter for Your Get-Home or Bug-Out Bag</title>
    <link>https://prep-guides.smallblockfuelie.workers.dev/portable-water-filter.html</link>
