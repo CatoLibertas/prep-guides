@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /TEMPLATE-new-guide.html
+
+Sitemap: https://prep-guides.smallblockfuelie.workers.dev/sitemap.xml

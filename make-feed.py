@@ -62,3 +62,23 @@ for u in ups:
         h=re.sub(r'(<a class="card" href="%s">\s*<span class="tag">[^<]*</span>)'%re.escape(u['file']),r'\1 <span class="new">New</span>',h,count=1)
 open('public/index.html','w').write(h)
 print('ok',len(ups),'entries; base',base)
+
+# sitemap, robots.txt, and canonical tags
+import glob,os
+EXCLUDE={'TEMPLATE-new-guide.html','barter.html'}  # template is not a guide; remove barter.html here when it is published
+pages=sorted(os.path.basename(p) for p in glob.glob('public/*.html') if os.path.basename(p) not in EXCLUDE)
+last={}
+for u in ups: last.setdefault(u['file'],u['date'])
+def url(f): return base+'/' if f=='index.html' else f'{base}/{f}'
+sm='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+for f in pages:
+    sm+=f' <url>\n  <loc>{url(f)}</loc>\n'+(f'  <lastmod>{last[f]}</lastmod>\n' if f in last else '')+' </url>\n'
+sm+='</urlset>\n'
+open('public/sitemap.xml','w').write(sm)
+open('public/robots.txt','w').write(f"User-agent: *\nAllow: /\nDisallow: /TEMPLATE-new-guide.html\n\nSitemap: {base}/sitemap.xml\n")
+for f in pages:
+    p='public/'+f; t=open(p).read()
+    if 'rel="canonical"' not in t and '<link rel="stylesheet"' in t:
+        t=t.replace('<link rel="stylesheet"',f'<link rel="canonical" href="{url(f)}">\n<link rel="stylesheet"',1)
+        open(p,'w').write(t)
+print('sitemap',len(pages),'pages')
