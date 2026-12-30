@@ -6,7 +6,14 @@
   <description>Free, plain-English guides for emergency water, food, and home preparedness.</description>
   <language>en-us</language>
   <atom:link href="https://prep-guides.smallblockfuelie.workers.dev/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Tue, 15 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <item>
+   <title>Start Here: First Steps in Prepping</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/start-here.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/start-here.html</guid>
+   <pubDate>Wed, 30 Dec 2026 12:00:00 +0000</pubDate>
+   <description>A short list of low-cost first steps to get prepared, including starting a network, emergency cash, a half tank of gas, an emergency sheet, and a printable rotation sheet.</description>
+  </item>
   <item>
    <title>Skills: Supplies Are Only Half of Being Prepared</title>
    <link>https://prep-guides.smallblockfuelie.workers.dev/skills.html</link>

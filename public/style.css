@@ -98,3 +98,15 @@ article h3{margin:22px 0 6px;font-size:1.1rem;color:var(--accent-dark)}
 .whatsnew .rss{margin:.6rem 0 0;font-size:.9rem}
 .new{display:inline-block;margin-left:.4rem;padding:.05rem .45rem;border-radius:999px;background:#c0392b;color:#fff;font-size:.72rem;font-weight:700;letter-spacing:.03em;vertical-align:middle}
 @media print{.whatsnew,.new{display:none}}
+
+/* Start Here rotation sheet */
+.rot th,.rot td{border:1px solid var(--line);padding:12px 8px;vertical-align:top}
+.rot td{height:44px}
+.rot .r1{width:30%}.rot .r2{width:20%}.rot .r3{width:16%}.rot .r4{width:14%}.rot .r5{width:20%}
+.mon th,.mon td{border:1px solid var(--line);padding:12px 8px}
+.mon td{height:52px}
+.mon .m1{width:16%}.mon .m2{width:74%}.mon .m3{width:10%}
+.rot,.mon{width:100%;border-collapse:collapse}
+@media print{.pb{break-before:page;page-break-before:always}.rot td{height:34px}.mon td{height:44px}}
+@media(max-width:480px){.rot th,.rot td,.mon th,.mon td{padding:8px 3px;font-size:12px;overflow-wrap:anywhere}.rot .r5{width:22%}.rot .r3{width:15%}}
+@media print{.hide-print{display:none}}

@@ -4,6 +4,12 @@
   "site_description": "Free, plain-English guides for emergency water, food, and home preparedness.",
   "updates": [
     {
+      "file": "start-here.html",
+      "title": "Start Here: First Steps in Prepping",
+      "date": "2026-12-30",
+      "summary": "A short list of low-cost first steps to get prepared, including starting a network, emergency cash, a half tank of gas, an emergency sheet, and a printable rotation sheet."
+    },
+    {
       "file": "mesh-messaging.html",
       "title": "Off-Grid and Secure Messaging",
       "date": "2026-12-10",
