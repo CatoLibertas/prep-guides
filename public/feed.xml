@@ -6,7 +6,14 @@
   <description>Free, plain-English guides for emergency water, food, and home preparedness.</description>
   <language>en-us</language>
   <atom:link href="https://prep-guides.smallblockfuelie.workers.dev/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Wed, 30 Dec 2026 12:00:00 +0000</lastBuildDate>
+  <lastBuildDate>Fri, 01 Jan 2027 12:00:00 +0000</lastBuildDate>
+  <item>
+   <title>Small Generators for Emergencies: Where to Start</title>
+   <link>https://prep-guides.smallblockfuelie.workers.dev/generators.html</link>
+   <guid isPermaLink="true">https://prep-guides.smallblockfuelie.workers.dev/generators.html</guid>
+   <pubDate>Fri, 01 Jan 2027 12:00:00 +0000</pubDate>
+   <description>An entry-level look at small 120-volt dual fuel generators: what to power first, what they cannot run, and how to use one safely.</description>
+  </item>
   <item>
    <title>Start Here: First Steps in Prepping</title>
    <link>https://prep-guides.smallblockfuelie.workers.dev/start-here.html</link>
