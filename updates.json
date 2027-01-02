@@ -4,6 +4,12 @@
   "site_description": "Free, plain-English guides for emergency water, food, and home preparedness.",
   "updates": [
     {
+      "file": "home-emergency-power-plan.html",
+      "title": "Home Emergency Power Plan: A Simple Outline",
+      "date": "2027-01-01",
+      "summary": "A simple outline for planning emergency power at home: list what must run, measure its watts, and choose how to supply it, including a small generator paired with a battery power station, with a printable worksheet."
+    },
+    {
       "file": "generators.html",
       "title": "Small Generators for Emergencies: Where to Start",
       "date": "2027-01-01",
